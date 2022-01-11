@@ -21,7 +21,7 @@ If you'd like to enable/disable MeddleMonkey checking for updates automatically 
 
 ## Userscripts
 
-Userscripts does not have the ability to check for updates automatically, but you can check for updates manually.
+Userscripts does not have the ability to check for updates automatically, so you'll have to check for them manually. Simply download the news and put them in your iCloud Drive where the others are stored. If on iOS make sure the files are downloaded from iCloud Drive onto your phone in the Files app.
 
 iOS: 
 1. Select the puzzle icon,
